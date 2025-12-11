@@ -1,0 +1,12 @@
+*{
+    font-family: sans-serif;
+}
+h1{
+    font-size: 28px;
+}
+
+.flex{
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
